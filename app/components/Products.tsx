@@ -1,5 +1,4 @@
 import Link from "next/link";
-import FadeIn from "./FadeIn";
 
 const products = [
   {
@@ -73,7 +72,6 @@ const products = [
 
 export default function Products() {
   return (
-    <FadeIn>
     <section id="products" className="bg-[#FFF8F3] py-24">
       <div className="max-w-7xl mx-auto px-8">
 
@@ -182,6 +180,5 @@ export default function Products() {
 
       </div>
     </section>
-    </FadeIn>
   );
 }
