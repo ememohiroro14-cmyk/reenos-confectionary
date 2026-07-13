@@ -1,5 +1,3 @@
-import FadeIn from "./FadeIn";
-
 const stockists = [
   {
     name: "Aged Supermarket",
@@ -40,7 +38,6 @@ const stockists = [
 
 export default function Stockists() {
   return (
-    <FadeIn>
     <section
       id="stockists"
       className="bg-white py-24"
@@ -68,13 +65,13 @@ export default function Stockists() {
                 📍 {shop.name}
               </h3>
 
-              <p className="mt-3 text-gray-600">
+              <p className="mt-3 text-gray-700">
                 {shop.location}
               </p>
 
               <div className="mt-6">
 
-                <p className="font-semibold text-gray-700">
+                <p className="font-semibold text-[#333333]">
                   Available Products
                 </p>
 
@@ -82,7 +79,10 @@ export default function Stockists() {
 
                   {shop.products.map((product) => (
 
-                    <li key={product}>
+                    <li
+                      key={product}
+                      className="text-gray-800"
+                    >
                       ✅ {product}
                     </li>
 
@@ -100,6 +100,5 @@ export default function Stockists() {
 
       </div>
     </section>
-    </FadeIn>
   );
 }

@@ -21,10 +21,7 @@ export default function Navbar() {
   return (
     <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-sm">
       <div className="max-w-7xl mx-auto px-6">
-
         <div className="flex items-center justify-between">
-
-          {/* Logo */}
 
           <Link href="#home" className="flex items-center">
             <Image
@@ -37,10 +34,7 @@ export default function Navbar() {
             />
           </Link>
 
-          {/* Desktop Menu */}
-
           <div className="hidden lg:flex items-center gap-8">
-
             {links.map((link) => (
               <Link
                 key={link.name}
@@ -58,32 +52,25 @@ export default function Navbar() {
             >
               Order Now
             </Link>
-
           </div>
-
-          {/* Mobile Menu Button */}
 
           <button
             onClick={() => setMenuOpen(!menuOpen)}
-            className="lg:hidden"
+            className="lg:hidden text-[#7B1E1E]"
           >
             {menuOpen ? (
-              <X size={30} />
+              <X size={30} className="text-[#7B1E1E]" />
             ) : (
-              <Menu size={30} />
+              <Menu size={30} className="text-[#7B1E1E]" />
             )}
           </button>
 
         </div>
 
-        {/* Mobile Menu */}
-
         {menuOpen && (
-
           <div className="lg:hidden pb-6">
 
             {links.map((link) => (
-
               <Link
                 key={link.name}
                 href={link.href}
@@ -92,7 +79,6 @@ export default function Navbar() {
               >
                 {link.name}
               </Link>
-
             ))}
 
             <Link
@@ -104,7 +90,6 @@ export default function Navbar() {
             </Link>
 
           </div>
-
         )}
 
       </div>
